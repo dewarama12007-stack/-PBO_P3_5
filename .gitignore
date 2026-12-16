@@ -1,0 +1,29 @@
+# Maven build output
+target/
+
+# Local runtime DB configuration (contains local credentials)
+db_config.properties
+
+# Runtime uploaded posters
+src/main/java/cineverse/posters/upload_*
+
+# NetBeans & IDE metadata
+nb-configuration.xml
+nbactions.xml
+.nb-gradle/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Java & OS artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
